@@ -44,7 +44,8 @@ jobs:
       - name: Install Android build components
         run: |
           yes | sdkmanager --licenses
-          sdkmanager "platforms;android-35" "platforms;android-37" "ndk;28.2.13676358" "cmake;3.22.1"
+          sdkmanager "platforms;android-35" "ndk;28.2.13676358" "cmake;3.22.1"
+          sdkmanager --channel=3 "platforms;android-37"
 
       - name: Restore app signing key
         env:

@@ -1,0 +1,40 @@
+name: music_sheet
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  file_picker: ^13.6.3
+  flutter:
+    sdk: flutter
+  google_mlkit_document_scanner: ^0.7.2
+  google_mlkit_text_recognition: ^1.0.3
+  image: ^4.13.1
+  image_picker: ^1.2.4
+  material_ui: ^1.1.0
+  open_filex: ^5.0.0
+  path: ^1.9.1
+  path_provider: ^2.1.7
+  pdf: ^3.13.1
+  pdfrx: ^3.2.0
+  permission_handler: ^13.0.2
+  share_plus: ^13.3.1
+  uuid: ^4.6.0
+  wakelock_plus: ^1.8.2
+  xml: ^7.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/readings.txt
+  fonts:
+    - family: Parnumation4
+      fonts:
+        - asset: assets/Parnumation4.ttf

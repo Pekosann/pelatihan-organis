@@ -1,0 +1,17 @@
+# Tests of the Type tab with real drawing, without the app's native plugins (pdfrx needs a C
+# compiler on the PC). Run: flutter test   (pictures: test/shots/, made with --update-goldens)
+name: widget_tests
+publish_to: 'none'
+environment:
+  sdk: ^3.14.0
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  path: ^1.9.1
+  xml: ^7.1.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true

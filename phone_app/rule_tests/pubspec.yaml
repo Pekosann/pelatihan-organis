@@ -1,0 +1,11 @@
+# Pure-Dart tests for the OCR rules in ../lib (analysis, grouping, models).
+# Separate from the app so they run with `dart test` without the app's native
+# plugins (pdfrx needs a C compiler on the PC for host builds).
+name: rule_tests
+publish_to: 'none'
+environment:
+  sdk: ^3.14.0
+dependencies:
+  xml: ^7.1.0
+dev_dependencies:
+  test: ^1.25.0

@@ -20,7 +20,7 @@ jobs:
   build-and-release:
     runs-on: ubuntu-latest
     env:
-      ANDROID_USER_HOME: ${{ runner.temp }}/android-user
+      ANDROID_USER_HOME: ${{ github.workspace }}/.android
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
